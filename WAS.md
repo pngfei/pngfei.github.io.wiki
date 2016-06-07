@@ -32,7 +32,7 @@ WAP Knowledge:
     Each service added to a plan can be configured with quota settings to help you manage your cloud capacity.
         
 Q&A:
-    1. What is Azure Resource Manager and templates?
+    1. What is Azure Resource Manager, templates, resource group?
         A: https://azure.microsoft.com/en-us/documentation/articles/resource-group-overview/
     2. Licensing
     3. Only generation 1 VM?
@@ -40,6 +40,7 @@ Q&A:
     5. What is Marketplace items?
     6. What is the Azure Stack marketplace
     7. What is resource group?
+    8. When WAP and Windows 2016 commercial?
 
 WAS Hardware Requirement
     1. 16 physical processor cores
@@ -48,7 +49,12 @@ WAS Hardware Requirement
     4. a cluster of 4 physical server
     5. Windows Server 2016
 
-WAS Licensing?
+Concerns:
+    1. WAS Licensing
+
+My Azure Account:
+pngfei@pngfeizhao.partner.onmschina.cn
+
 
 References:
     https://azure.microsoft.com/en-us/documentation/azure-stack/
