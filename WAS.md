@@ -48,6 +48,8 @@ WAS Hardware Requirement
     4. a cluster of 4 physical server
     5. Windows Server 2016
 
+WAS Licensing?
+
 References:
     https://azure.microsoft.com/en-us/documentation/azure-stack/
     https://feedback.azure.com/forums/344565-azure-stack
